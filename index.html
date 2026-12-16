@@ -241,6 +241,7 @@
   .cardgifs.wide{width:clamp(240px,42%,420px)}
   .gifrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .gifrow figure{margin:0}
+  .pending{font-family:var(--mono);font-size:12.5px;color:var(--faint);margin-top:22px}
   .subhead{font-family:var(--mono);font-size:14px;color:var(--red-bright);letter-spacing:.06em;margin:44px 0 6px;font-weight:600}
   .submitted{list-style:none;border-top:1px solid var(--line)}
   .submitted li{padding:14px 4px;border-bottom:1px solid var(--line);font-size:15px;color:#c7c7d0}
@@ -342,14 +343,14 @@
 
   <div class="research-body" style="margin-top:26px">
     <p>I work on both sides of the <strong>theory–experiment interface</strong> in condensed matter physics. As a theorist, I develop ab initio many-body frameworks (and the large-scale HPC pipelines behind them) that turn microscopic Hamiltonians into measurable observables: phonon linewidths, thermal conductivities, electron–phonon coupling matrix elements, and nonequilibrium quasiparticle distributions. As an experimentalist, I lead <strong>synchrotron and spectroscopy campaigns</strong> at national facilities (APS, CHESS, LANL) and distill IXS, XRD, DFXM, and Raman data into the same physical quantities, so prediction and measurement meet on common ground.</p>
-    <p>The unifying thread is <strong>coupled bosonic and fermionic excitations out of equilibrium</strong>: phonons scattering off a fluctuating charge-density wave, dynamical spin correlations throttling heat flow in a 2D magnet, and phonon bursts that break Cooper pairs and flip Majorana parity in qubits. One language (Green's functions, Bethe–Salpeter, and Kadanoff–Baym/Usadel kinetics) describes all of them. I also build <strong>LLM-based agentic workflows</strong> (MCP integrations and assumption-tracking tools) that keep theory, computation, and experiment reproducibly linked.</p>
+    <p>The unifying thread is <strong>coupled bosonic and fermionic excitations out of equilibrium</strong>: phonons scattering off a fluctuating charge-density wave, spins and lattice vibrations exchanging energy in 2D magnets, and phonon bursts that break Cooper pairs and flip Majorana parity in qubits. One language (Green's functions, Bethe–Salpeter, and Kadanoff–Baym/Usadel kinetics) describes all of them. I also build <strong>LLM-based agentic workflows</strong> (MCP integrations and assumption-tracking tools) that keep theory, computation, and experiment reproducibly linked.</p>
   </div>
   <div class="focus-grid">
   <div class="card">
     <div class="card-text">
       <div class="num">01</div>
       <h3>Fluctuating charge-density waves &amp; anomalous heat transport</h3>
-      <p>In 2H-TaSe₂ the in-plane thermal conductivity peaks sharply at the 122 K CDW transition, falls to a minimum near 210 K, and then reverses, rising with temperature up to 350 K. I built the microscopic theory behind this reversal (CDW propagator, phonon–CDW vertex, and acoustic-phonon self-energy from fluctuating order) and am now driving 10⁴-atom molecular dynamics with fine-tuned MACE potentials, trained on ab initio MD, to tie the simulated hysteresis and heat transport to the measured 122 K anomaly.</p>
+      <p>In 2H-TaSe₂ the in-plane thermal conductivity peaks sharply at the 122 K CDW transition, falls to a minimum near 210 K, and then reverses, rising with temperature up to 350 K. I built the microscopic theory behind this reversal: the CDW propagator, phonon–CDW vertex, and acoustic-phonon self-energy from fluctuating order.</p>
     </div>
     <div class="cardfigs">
       <figure><img src="img/tase2_kappa.jpg" alt="Nonmonotonic thermal conductivity of 2H-TaSe2 from 78 K to 350 K" loading="lazy"><figcaption>κ(T) of 2H-TaSe₂ · arXiv:2603.15915</figcaption></figure>
@@ -360,7 +361,7 @@
     <div class="card-text">
       <div class="num">02</div>
       <h3>Electron–phonon coupling from experiment and many-body theory</h3>
-      <p>I extract mode-resolved electron–phonon coupling directly from measured phonon linewidths. In the Weyl semimetal WTe₂, IXS at 17 K and 297 K combined with first-principles electronic structure shows coupling that is strongly anisotropic and temperature dependent, linked to a Lifshitz transition near 160 K that reshapes the Fermi surface. In parallel I develop GW-perturbation-theory (GWPT) corrected electron–phonon pipelines for ultrawide-bandgap semiconductors (AlN, p-type diamond) and correlated superconductors.</p>
+      <p>I extract mode-resolved electron–phonon coupling directly from measured phonon linewidths. In the Weyl semimetal WTe₂, IXS at 17 K and 297 K combined with first-principles electronic structure shows coupling that is strongly anisotropic and temperature dependent, linked to a Lifshitz transition near 160 K that reshapes the Fermi surface. In parallel I develop many-body (GW) corrections to first-principles electron–phonon coupling for wide-bandgap semiconductors and superconductors.</p>
     </div>
     <figure class="cardfig-wrap"><img class="cardfig" src="img/wte2_epc.jpg" alt="Workflow from IXS phonon linewidths and DFT electrons to electron-phonon coupling in WTe2" loading="lazy"><figcaption>IXS + DFT → |g(q)|² in WTe₂ · arXiv:2612.06166</figcaption></figure>
   </div>
@@ -368,14 +369,11 @@
     <div class="card-text">
       <div class="num">03</div>
       <h3>Radiation-induced quasiparticle poisoning in superconducting qubits</h3>
-      <p>Ionizing radiation launches phonon cascades that break Cooper pairs and cause correlated qubit errors. I built an end-to-end first-principles pipeline that follows the real energy pathway: Geant4 energy deposition → Monte Carlo phonon transport with anharmonic down-conversion → atomistic Green's-function transmission across the Al|Si interface → Keldysh–Usadel quasiparticle–phonon kinetics in the film. The poisoning rate is traced back to microscopic material parameters rather than a fitted T<sub>1</sub>, which makes it predictive across materials and geometries.</p>
+      <p>Ionizing radiation launches phonon cascades that break Cooper pairs and cause correlated qubit errors. Building on my ab initio theory of nonequilibrium quasiparticle–phonon dynamics in superconductors (AVS Quantum Science, Editor's Pick), I am developing a multiscale first-principles description of phonon-mediated quasiparticle poisoning that links device-level error rates to microscopic material parameters.</p>
     </div>
-    <div class="cardgifs wide">
-      <figure><img class="light" src="img/qp_cascade.jpg" alt="Multiscale cascade from radiation impact to quasiparticle dynamics in a superconducting qubit" loading="lazy"><figcaption>cascade-resolved poisoning model</figcaption></figure>
-      <div class="gifrow">
-        <figure><img src="al_qp.gif" alt="Al film quasiparticle-density animation" loading="lazy"><figcaption>Al film · QP density</figcaption></figure>
-        <figure><img src="nb_qp.gif" alt="Nb film quasiparticle-density animation" loading="lazy"><figcaption>Nb film · QP density</figcaption></figure>
-      </div>
+    <div class="cardgifs">
+      <figure><img src="al_qp.gif" alt="Al film quasiparticle-density animation" loading="lazy"><figcaption>Al film · QP density</figcaption></figure>
+      <figure><img src="nb_qp.gif" alt="Nb film quasiparticle-density animation" loading="lazy"><figcaption>Nb film · QP density</figcaption></figure>
     </div>
   </div>
   <div class="card">
@@ -390,7 +388,7 @@
     <div class="card-text">
       <div class="num">05</div>
       <h3>Spin–phonon coupling, topology &amp; 2D magnetism</h3>
-      <p>I developed a hybrid Boltzmann-transport / spin-dynamics formalism for ab initio spin–phonon scattering and used it to find a colossal (&gt;50%) suppression of lattice thermal conductivity by dynamical spin correlations in CrSBr, in agreement with experiment. Earlier work predicted topological phonon–magnon bands and a thermal Hall response in honeycomb ferromagnets; I now treat excitons, magnons, and phonons together with a spinor Bethe–Salpeter (T-matrix) approach for magnetically dressed exciton-polaritons in van der Waals antiferromagnets.</p>
+      <p>I study how spins, phonons, and excitons couple in two-dimensional magnets. Earlier work predicted topological phonon–magnon bands, with Berry-curvature-carrying gaps and a thermal Hall response, in honeycomb ferromagnets. Current work develops first-principles theory of spin–phonon heat transport in van der Waals magnets and of magnetically dressed exciton-polaritons in van der Waals antiferromagnets.</p>
     </div>
     <figure class="cardfig-wrap"><img class="cardfig" src="img/phonon_magnon.jpg" alt="Phonons and 2D magnetism hybridizing into topological states" loading="lazy"><figcaption>phonon–magnon hybridization · PRB 104, 064305</figcaption></figure>
   </div>
@@ -398,9 +396,8 @@
     <div class="card-text">
       <div class="num">06</div>
       <h3>Interfacial thermal transport beyond the harmonic picture</h3>
-      <p>Standard atomistic Green's-function (AGF) calculations treat an interface as a harmonic scatterer and miss the electrons in a metal contact. I extended AGF to include interfacial electron–phonon coupling self-consistently, improving the accuracy of interface thermal transport by more than 20% for Si–Al. The same interface model supplies the phonon transmission stage of the qubit-poisoning pipeline.</p>
+      <p>Atomistic Green's-function (AGF) calculations usually treat an interface as a harmonic phonon scatterer and leave out the electrons in a metal contact. I am extending interface transport theory to include electron–phonon coupling, relevant to metal–semiconductor contacts in power electronics and to phonon transmission into superconducting films.</p>
     </div>
-    <figure class="cardfig-wrap"><img class="cardfig" src="img/agf_interface.jpg" alt="Ab initio Si|Al interface supercell" loading="lazy"><figcaption>Si|Al ab initio interface supercell</figcaption></figure>
   </div>
   <div class="card">
     <div class="card-text">
@@ -518,13 +515,7 @@
 
   </div>
 
-  <h3 class="subhead">Under submission</h3>
-  <ul class="submitted">
-    <li><b>Ab initio cascade-resolved framework for radiation-induced quasiparticle poisoning in superconducting qubits</b><span><span class="me">Huang, H.</span>, Christiansen-Salameh, J., Kielar, S., Sampson, R., Tian, Z.</span></li>
-    <li><b>Giant suppression of lattice heat transport by dynamical spin correlations</b><span><span class="me">Huang, H.</span>, Li, C., Liu, W., Vallin, M., Trinh, C., Polhamus, D., Lv, B., Pettes, M., Tian, Z.</span></li>
-    <li><b>Atomistic Green's function method with electron–phonon coupling for interfacial thermal transport</b><span><span class="me">Huang, H.</span>, Tian, Z.</span></li>
-    <li><b>Many-body corrections to electron–phonon coupling and coupled transport in p-type diamond</b><span><span class="me">Huang, H.</span>, Tian, Z.</span></li>
-  </ul>
+  <p class="pending">Further manuscripts are under submission; they will be listed here once published.</p>
 </section>
 
 <section id="experience">
@@ -535,7 +526,7 @@
       <div class="when">2025–present</div>
       <h3>Postdoctoral Fellow</h3>
       <div class="where">Cornell University · Sibley School of Mechanical &amp; Aerospace Engineering · Prof. Zhiting Tian's group</div>
-      <p>Spin–phonon transport, electron–phonon-coupled interface transport, multiscale qubit-decoherence modeling, ML-accelerated molecular dynamics of CDW melting, and agentic AI workflows for physics.</p>
+      <p>Electron–phonon and spin–phonon physics, interfacial thermal transport, qubit decoherence, and agentic AI workflows for physics.</p>
     </div>
     <div class="tl">
       <div class="when">2021–2025</div>
@@ -551,42 +542,6 @@
       <div class="when">2015–2019</div>
       <h3>B.S., Physics</h3>
       <div class="where">University of California, San Diego</div>
-    </div>
-  </div>
-</section>
-
-<section id="honors">
-  <div class="eyebrow">Recognition &amp; Service</div>
-  <h2>Honors, talks &amp; teaching</h2>
-  <div class="cols three">
-    <div>
-      <h3>// honors &amp; programs</h3>
-      <ul>
-        <li><b>Cornell nominee, ACS–Moore Postdoctoral Bridge Award in Quantum Materials</b><span>2026</span></li>
-        <li><b>Cornell Postdoctoral Leadership Program</b><span>2026</span></li>
-        <li><b>Editor's Pick · AVS Quantum Science</b><span>quasiparticle–phonon dynamics in superconductors · 2024</span></li>
-        <li><b>US Quantum Information Science Summer School</b><span>Oak Ridge National Laboratory · 2024</span></li>
-        <li><b>26th National School on Neutron &amp; X-Ray Scattering</b><span>Argonne / Oak Ridge · 2023</span></li>
-        <li><b>Member, American Physical Society</b><span>2024–present</span></li>
-      </ul>
-    </div>
-    <div>
-      <h3>// selected presentations</h3>
-      <ul>
-        <li><b>Anomalous thermal transport reveals weak first-order melting of CDWs in 2H-TaSe₂</b><span>AFOSR Joint Review, Materials for Extreme Environments &amp; Condensed Matter Physics · Arlington, VA · poster · 2026</span></li>
-        <li><b>Anisotropic propagation of magnetically dressed exciton-polaritons in van der Waals antiferromagnets</b><span>SMT · 2025</span></li>
-        <li><b>Nonequilibrium mode-resolved phonon-mediated quasiparticle poisoning in superconducting qubits</b><span>US QIS Summer School · Oak Ridge, TN · poster · 2024</span></li>
-        <li><b>Phonon mode-resolved theory of nonequilibrium quasiparticle–phonon dynamics in superconducting qubits</b><span>Cornell Quantum Day · invited oral · 2023</span></li>
-      </ul>
-    </div>
-    <div>
-      <h3>// teaching &amp; mentoring</h3>
-      <ul>
-        <li><b>Lead TA · ENGRD 2020 Statics &amp; Mechanics of Solids</b><span>Cornell · 12 sections · Fall 2024</span></li>
-        <li><b>TA · MAE 5730 Intermediate Dynamics</b><span>Cornell · lectures on Lagrangian mechanics · Fall 2023</span></li>
-        <li><b>Teaching Fellow · Semiconductor Device Physics; Electromagnetism &amp; Circuit Theory</b><span>GEC Academy · 2023–2024</span></li>
-        <li><b>Graduate mentor · two undergraduate researchers</b><span>AIMD and Raman studies of spin–phonon coupling in CrSBr · 2023–2025</span></li>
-      </ul>
     </div>
   </div>
 </section>
