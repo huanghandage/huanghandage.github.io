@@ -239,6 +239,10 @@
   .cardfigs figcaption,.cardfig-wrap figcaption{font-family:var(--mono);font-size:11px;color:var(--faint);text-align:center;margin-top:6px;letter-spacing:.04em}
   .cardgifs img.light{background:#fff;padding:6px}
   .cardgifs.wide{width:clamp(240px,42%,420px)}
+  .card.stack{flex-direction:column;align-items:stretch;gap:22px}
+  .widefig{margin:0}
+  .widefig img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}
+  .widefig figcaption{font-family:var(--mono);font-size:11px;color:var(--faint);text-align:center;margin-top:6px;letter-spacing:.04em}
   .gifrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .gifrow figure{margin:0}
   .pending{font-family:var(--mono);font-size:12.5px;color:var(--faint);margin-top:22px}
@@ -365,16 +369,13 @@
     </div>
     <figure class="cardfig-wrap"><img class="cardfig" src="img/wte2_epc.jpg" alt="Workflow from IXS phonon linewidths and DFT electrons to electron-phonon coupling in WTe2" loading="lazy"><figcaption>IXS + DFT → |g(q)|² in WTe₂ · arXiv:2612.06166</figcaption></figure>
   </div>
-  <div class="card">
+  <div class="card stack">
     <div class="card-text">
       <div class="num">03</div>
       <h3>Radiation-induced quasiparticle poisoning in superconducting qubits</h3>
-      <p>Ionizing radiation launches phonon cascades that break Cooper pairs and cause correlated qubit errors. Building on my ab initio theory of nonequilibrium quasiparticle–phonon dynamics in superconductors (AVS Quantum Science, Editor's Pick), I am developing a multiscale first-principles description of phonon-mediated quasiparticle poisoning that links device-level error rates to microscopic material parameters.</p>
+      <p>Ionizing radiation launches phonon cascades that break Cooper pairs and cause correlated qubit errors. Building on my ab initio theory of nonequilibrium quasiparticle–phonon dynamics in superconductors (AVS Quantum Science, Editor's Pick), I am developing a multiscale first-principles description of phonon-mediated quasiparticle poisoning that links device-level error rates to microscopic material parameters. The calculation runs as a multi-agent AI workflow: one agent per physical stage, coordinated by a master agent and checked by an independent validation layer.</p>
     </div>
-    <div class="cardgifs">
-      <figure><img src="al_qp.gif" alt="Al film quasiparticle-density animation" loading="lazy"><figcaption>Al film · QP density</figcaption></figure>
-      <figure><img src="nb_qp.gif" alt="Nb film quasiparticle-density animation" loading="lazy"><figcaption>Nb film · QP density</figcaption></figure>
-    </div>
+    <figure class="widefig"><a href="img/qp_agent_workflow.svg" target="_blank" rel="noopener"><img src="img/qp_agent_workflow.svg" alt="Multi-agent workflow: human–AI interface, master agent and theory module, five stage agents from radiation cascade to film kinetics, support agents, validation layer and hooks" loading="lazy"></a><figcaption>multi-agent workflow for the radiation → film-kinetics chain</figcaption></figure>
   </div>
   <div class="card">
     <div class="card-text">

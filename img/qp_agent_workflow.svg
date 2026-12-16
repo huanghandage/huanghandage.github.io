@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Times New Roman, Times, Liberation Serif, DejaVu Serif, serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.4 L 10 5 L 0 8.6 z" fill="#6E7A87"/></marker></defs>
+<rect width="1920" height="1080" fill="#FFFFFF"/>
+<rect x="46.0" y="22.0" width="1450.0" height="155.2" rx="10" fill="#EDF2F8" stroke="#A3B7CC" stroke-width="1.4"/>
+<text x="66.0" y="95.6" font-size="30" font-weight="700" fill="#1B2430">Human–AI</text>
+<text x="66.0" y="129.6" font-size="30" font-weight="700" fill="#1B2430">interface</text>
+<rect x="296.0" y="36.0" width="381.3" height="127.2" rx="8" fill="#FFFFFF" stroke="#C6D4E1" stroke-width="1.4"/>
+<text x="309.0" y="70.2" font-size="25" font-weight="700" fill="#1B2430">User input</text>
+<text x="309.0" y="109.9" font-size="21.5" fill="#55626F">–</text>
+<text x="327.3" y="109.9" font-size="21.5" fill="#1B2430">goals, constraints, priorities</text>
+<text x="309.0" y="142.2" font-size="21.5" fill="#55626F">–</text>
+<text x="327.3" y="142.2" font-size="21.5" fill="#1B2430">material system and geometry</text>
+<rect x="691.3" y="36.0" width="381.3" height="127.2" rx="8" fill="#FFFFFF" stroke="#C6D4E1" stroke-width="1.4"/>
+<text x="704.3" y="70.2" font-size="25" font-weight="700" fill="#1B2430">Documentation</text>
+<text x="704.3" y="109.9" font-size="21.5" fill="#55626F">–</text>
+<text x="722.6" y="109.9" font-size="21.5" fill="#1B2430">methods, assumptions, workflows</text>
+<text x="704.3" y="142.2" font-size="21.5" fill="#55626F">–</text>
+<text x="722.6" y="142.2" font-size="21.5" fill="#1B2430">worked examples and tutorials</text>
+<rect x="1086.7" y="36.0" width="381.3" height="127.2" rx="8" fill="#FFFFFF" stroke="#C6D4E1" stroke-width="1.4"/>
+<text x="1099.7" y="70.2" font-size="25" font-weight="700" fill="#1B2430">Results and reports</text>
+<text x="1099.7" y="109.9" font-size="21.5" fill="#55626F">–</text>
+<text x="1117.9" y="109.9" font-size="21.5" fill="#1B2430">summary, key figures, insights</text>
+<text x="1099.7" y="142.2" font-size="21.5" fill="#55626F">–</text>
+<text x="1117.9" y="142.2" font-size="21.5" fill="#1B2430">links to the full results</text>
+<rect x="1530.0" y="22.0" width="344.0" height="162.6" rx="8" fill="#FFFFFF" stroke="#AFB9C3" stroke-width="1.4"/>
+<text x="1658.2" y="58.1" font-size="26" font-weight="700" fill="#1B2430">Human</text>
+<text x="1544.0" y="99.0" font-size="21.5" fill="#55626F">–</text>
+<text x="1562.3" y="99.0" font-size="21.5" fill="#1B2430">scientists and domain experts</text>
+<text x="1544.0" y="131.2" font-size="21.5" fill="#55626F">–</text>
+<text x="1562.3" y="131.2" font-size="21.5" fill="#1B2430">set goals and scope</text>
+<text x="1544.0" y="163.5" font-size="21.5" fill="#55626F">–</text>
+<text x="1562.3" y="163.5" font-size="21.5" fill="#1B2430">give feedback, approve results</text>
+<line x1="1526.0" y1="103.3" x2="1504.0" y2="103.3" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="46.0" y="219.5" width="1050.0" height="243.7" rx="8" fill="#DAE7F6" stroke="#7C9EC7" stroke-width="1.4"/>
+<text x="459.4" y="269.8" font-size="38" font-weight="700" fill="#1B2430">Master agent</text>
+<text x="303.4" y="327.1" font-size="26" fill="#55626F">–</text>
+<text x="325.5" y="327.1" font-size="26" fill="#1B2430">plan the study and decompose it into stages</text>
+<text x="303.4" y="365.4" font-size="26" fill="#55626F">–</text>
+<text x="325.5" y="365.4" font-size="26" fill="#1B2430">control subagents, resources, and dependencies</text>
+<text x="303.4" y="403.8" font-size="26" fill="#55626F">–</text>
+<text x="325.5" y="403.8" font-size="26" fill="#1B2430">call the theory module when it is needed</text>
+<text x="303.4" y="442.1" font-size="26" fill="#55626F">–</text>
+<text x="325.5" y="442.1" font-size="26" fill="#1B2430">integrate validated results into the report</text>
+<rect x="1212.0" y="253.4" width="662.0" height="175.8" rx="8" fill="#EFECF5" stroke="#AEA3C6" stroke-width="1.4"/>
+<text x="1447.5" y="293.2" font-size="28" font-weight="700" fill="#1B2430">Theory module</text>
+<text x="1345.3" y="337.2" font-size="23" fill="#55626F">–</text>
+<text x="1364.9" y="337.2" font-size="23" fill="#1B2430">advanced analysis, invoked on demand</text>
+<text x="1345.3" y="371.5" font-size="23" fill="#55626F">–</text>
+<text x="1364.9" y="371.5" font-size="23" fill="#1B2430">derivations, limiting cases, closures</text>
+<text x="1345.3" y="405.7" font-size="23" fill="#55626F">–</text>
+<text x="1364.9" y="405.7" font-size="23" fill="#1B2430">guides the workflow, does not run it</text>
+<line x1="430.0" y1="177.2" x2="430.0" y2="219.5" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="446.0" y="206.3" font-size="21" font-style="italic" fill="#55626F">requests and objectives</text>
+<line x1="1020.0" y1="219.5" x2="1020.0" y2="177.2" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="1036.0" y="205.3" font-size="21" font-style="italic" fill="#55626F">results and explanations</text>
+<line x1="1096.0" y1="273.5" x2="1212.0" y2="273.5" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="1130.2" y="263.5" font-size="20" font-style="italic" fill="#55626F">query</text>
+<line x1="1212.0" y1="369.2" x2="1096.0" y2="369.2" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="1126.7" y="359.2" font-size="20" font-style="italic" fill="#55626F">results</text>
+<line x1="571.0" y1="463.2" x2="571.0" y2="482.4" stroke="#6E7A87" stroke-width="1.8"/>
+<line x1="22.0" y1="482.4" x2="1696.4" y2="482.4" stroke="#6E7A87" stroke-width="1.8"/>
+<rect x="39.0" y="466.0" width="450.9" height="24.1" fill="#FFFFFF"/>
+<text x="46.0" y="488.7" font-size="21" font-style="italic" fill="#55626F">Stage agents — one per step of the physical chain</text>
+<rect x="584.0" y="466.0" width="288.9" height="24.1" fill="#FFFFFF"/>
+<text x="591.0" y="488.7" font-size="21" font-style="italic" fill="#55626F">task decomposition and control</text>
+<rect x="46.0" y="498.1" width="355.2" height="135.9" rx="8" fill="#E3EFE5" stroke="#8FB598" stroke-width="1.4"/>
+<text x="157.0" y="535.9" font-size="28" font-weight="700" fill="#1B2430">1. Cascade</text>
+<text x="60.0" y="579.6" font-size="22.5" fill="#55626F">–</text>
+<text x="79.1" y="579.6" font-size="22.5" fill="#1B2430">track the particle cascade</text>
+<text x="60.0" y="613.2" font-size="22.5" fill="#55626F">–</text>
+<text x="79.1" y="613.2" font-size="22.5" fill="#1B2430">map where the energy lands</text>
+<line x1="223.6" y1="495.4" x2="223.6" y2="498.1" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="414.2" y="498.1" width="355.2" height="135.9" rx="8" fill="#E3EFE5" stroke="#8FB598" stroke-width="1.4"/>
+<text x="509.7" y="535.9" font-size="28" font-weight="700" fill="#1B2430">2. Relaxation</text>
+<text x="428.2" y="579.6" font-size="22.5" fill="#55626F">–</text>
+<text x="447.3" y="579.6" font-size="22.5" fill="#1B2430">turn energy into phonons</text>
+<text x="428.2" y="613.2" font-size="22.5" fill="#55626F">–</text>
+<text x="447.3" y="613.2" font-size="22.5" fill="#1B2430">build the transport source</text>
+<line x1="591.8" y1="495.4" x2="591.8" y2="498.1" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="782.4" y="498.1" width="355.2" height="135.9" rx="8" fill="#E3EFE5" stroke="#8FB598" stroke-width="1.4"/>
+<text x="882.5" y="535.9" font-size="28" font-weight="700" fill="#1B2430">3. Transport</text>
+<text x="796.4" y="579.6" font-size="22.5" fill="#55626F">–</text>
+<text x="815.5" y="579.6" font-size="22.5" fill="#1B2430">carry the burst to the film</text>
+<text x="796.4" y="613.2" font-size="22.5" fill="#55626F">–</text>
+<text x="815.5" y="613.2" font-size="22.5" fill="#1B2430">record when and where</text>
+<line x1="960.0" y1="495.4" x2="960.0" y2="498.1" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="1150.6" y="498.1" width="355.2" height="135.9" rx="8" fill="#E3EFE5" stroke="#8FB598" stroke-width="1.4"/>
+<text x="1256.7" y="535.9" font-size="28" font-weight="700" fill="#1B2430">4. Interface</text>
+<text x="1164.6" y="579.6" font-size="22.5" fill="#55626F">–</text>
+<text x="1183.7" y="579.6" font-size="22.5" fill="#1B2430">treat the film contact</text>
+<text x="1164.6" y="613.2" font-size="22.5" fill="#55626F">–</text>
+<text x="1183.7" y="613.2" font-size="22.5" fill="#1B2430">set injection and escape</text>
+<line x1="1328.2" y1="495.4" x2="1328.2" y2="498.1" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="1518.8" y="498.1" width="355.2" height="135.9" rx="8" fill="#E3EFE5" stroke="#8FB598" stroke-width="1.4"/>
+<text x="1600.9" y="535.9" font-size="28" font-weight="700" fill="#1B2430">5. Film kinetics</text>
+<text x="1532.8" y="579.6" font-size="22.5" fill="#55626F">–</text>
+<text x="1551.9" y="579.6" font-size="22.5" fill="#1B2430">evolve carriers and phonons</text>
+<text x="1532.8" y="613.2" font-size="22.5" fill="#55626F">–</text>
+<text x="1551.9" y="613.2" font-size="22.5" fill="#1B2430">output the recovery history</text>
+<line x1="1696.4" y1="495.4" x2="1696.4" y2="498.1" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="22.0" y1="482.4" x2="22.0" y2="653.2" stroke="#6E7A87" stroke-width="1.8"/>
+<line x1="22.0" y1="653.2" x2="1575.3" y2="653.2" stroke="#6E7A87" stroke-width="1.8"/>
+<rect x="39.0" y="636.8" width="400.4" height="24.1" fill="#FFFFFF"/>
+<text x="46.0" y="659.5" font-size="21" font-style="italic" fill="#55626F">Support agents — shared across every stage</text>
+<rect x="46.0" y="668.8" width="597.3" height="133.9" rx="8" fill="#EDF4EE" stroke="#A8C5AE" stroke-width="1.4"/>
+<text x="210.3" y="705.9" font-size="26" font-weight="700" fill="#1B2430">Materials and coupling</text>
+<text x="61.0" y="747.0" font-size="22" fill="#55626F">–</text>
+<text x="79.7" y="747.0" font-size="22" fill="#1B2430">structure, phonons, and their coupling</text>
+<text x="61.0" y="780.0" font-size="22" fill="#55626F">–</text>
+<text x="79.7" y="780.0" font-size="22" fill="#1B2430">shared inputs for every stage</text>
+<line x1="344.7" y1="666.2" x2="344.7" y2="668.8" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="661.3" y="668.8" width="597.3" height="133.9" rx="8" fill="#EDF4EE" stroke="#A8C5AE" stroke-width="1.4"/>
+<text x="821.0" y="705.9" font-size="26" font-weight="700" fill="#1B2430">Workflow orchestration</text>
+<text x="676.3" y="747.0" font-size="22" fill="#55626F">–</text>
+<text x="695.0" y="747.0" font-size="22" fill="#1B2430">data flow, file placement, conventions</text>
+<text x="676.3" y="780.0" font-size="22" fill="#55626F">–</text>
+<text x="695.0" y="780.0" font-size="22" fill="#1B2430">dependencies, checkpoints, versions</text>
+<line x1="960.0" y1="666.2" x2="960.0" y2="668.8" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="1276.7" y="668.8" width="597.3" height="133.9" rx="8" fill="#EDF4EE" stroke="#A8C5AE" stroke-width="1.4"/>
+<text x="1442.7" y="705.9" font-size="26" font-weight="700" fill="#1B2430">Analysis and reporting</text>
+<text x="1291.7" y="747.0" font-size="22" fill="#55626F">–</text>
+<text x="1310.4" y="747.0" font-size="22" fill="#1B2430">reduced models, metrics, sweeps</text>
+<text x="1291.7" y="780.0" font-size="22" fill="#55626F">–</text>
+<text x="1310.4" y="780.0" font-size="22" fill="#1B2430">figures and text tied to the results</text>
+<line x1="1575.3" y1="666.2" x2="1575.3" y2="668.8" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="46.0" y="837.6" width="980.0" height="220.4" rx="8" fill="#F9E8E8" stroke="#D3A0A0" stroke-width="1.4"/>
+<text x="332.2" y="880.1" font-size="30" font-weight="700" fill="#1B2430">Validation layer (independent)</text>
+<text x="320.6" y="926.9" font-size="24" fill="#55626F">–</text>
+<text x="341.0" y="926.9" font-size="24" fill="#1B2430">check conservation at every handoff</text>
+<text x="320.6" y="962.6" font-size="24" fill="#55626F">–</text>
+<text x="341.0" y="962.6" font-size="24" fill="#1B2430">sanity checks against known limits</text>
+<text x="320.6" y="998.2" font-size="24" fill="#55626F">–</text>
+<text x="341.0" y="998.2" font-size="24" fill="#1B2430">cross-validate methods, test convergence</text>
+<text x="320.6" y="1033.9" font-size="24" fill="#55626F">–</text>
+<text x="341.0" y="1033.9" font-size="24" fill="#1B2430">approval before any result is final</text>
+<rect x="1054.0" y="837.6" width="820.0" height="220.4" rx="8" fill="#EFE9F6" stroke="#B2A1CE" stroke-width="1.4"/>
+<text x="1249.3" y="880.1" font-size="30" font-weight="700" fill="#1B2430">Hooks and advanced techniques</text>
+<text x="1264.0" y="926.9" font-size="24" fill="#55626F">–</text>
+<text x="1284.4" y="926.9" font-size="24" fill="#1B2430">monitoring, logging, provenance</text>
+<text x="1264.0" y="962.6" font-size="24" fill="#55626F">–</text>
+<text x="1284.4" y="962.6" font-size="24" fill="#1B2430">guardrails against known failures</text>
+<text x="1264.0" y="998.2" font-size="24" fill="#55626F">–</text>
+<text x="1284.4" y="998.2" font-size="24" fill="#1B2430">self-correction and retry</text>
+<text x="1264.0" y="1033.9" font-size="24" fill="#55626F">–</text>
+<text x="1284.4" y="1033.9" font-size="24" fill="#1B2430">extensible to new materials and codes</text>
+<line x1="300.0" y1="802.8" x2="300.0" y2="837.6" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="760.0" y1="802.8" x2="760.0" y2="837.6" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="1250.0" y1="802.8" x2="1250.0" y2="837.6" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="1650.0" y1="802.8" x2="1650.0" y2="837.6" stroke="#6E7A87" stroke-width="1.8" marker-end="url(#ar)"/>
+<line x1="1031.0" y1="947.8" x2="1049.0" y2="947.8" stroke="#6E7A87" stroke-width="1.8" marker-start="url(#ar)" marker-end="url(#ar)"/>
+</svg>
